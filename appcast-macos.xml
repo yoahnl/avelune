@@ -1,0 +1,18 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Avelune Converter</title>
+        <item>
+            <title>0.1.1</title>
+            <pubDate>Sat, 21 Nov 2026 21:27:29 +0000</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/yoahnl/avelune/releases/download/avelune-converter-v0.1.1/Avelune-Converter-0.1.1-macOS.app.zip" length="44535267" type="application/octet-stream" sparkle:edSignature="rLEwD6/fhoCaYN+C1tN69Quklb2eVp+/WBLv9dKvu+XCUv7GIT2nHPKjV+2uKS//dj9QE2/qhfuaQcIopdbLDg=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: Xkqk+TenPSjNHkt3WfGPV1d8nBMe8HwDufpvGcuQAJfQEwTboGUg86ka1IOrKB3bTLbrP61pybJnxPJwE9QjAw==
+length: 1085
+-->

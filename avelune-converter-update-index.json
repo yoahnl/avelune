@@ -1,0 +1,31 @@
+{
+  "assets": [
+    {
+      "bytes": 51607557,
+      "name": "Avelune-Converter-0.1.1-macOS.dmg",
+      "sha256": "9bf9caebb8b1635f85e20d0335744970959e381ab2aa93671e1ee08e3b722f05",
+      "url": "https://github.com/yoahnl/avelune/releases/download/avelune-converter-v0.1.1/Avelune-Converter-0.1.1-macOS.dmg"
+    },
+    {
+      "bytes": 44535267,
+      "name": "Avelune-Converter-0.1.1-macOS.app.zip",
+      "sha256": "699b21bad468a52dd7619e2c0adcd3d91c2e753e412f18c4d1ad5e54eef1f6be",
+      "url": "https://github.com/yoahnl/avelune/releases/download/avelune-converter-v0.1.1/Avelune-Converter-0.1.1-macOS.app.zip"
+    },
+    {
+      "bytes": 1229,
+      "name": "appcast-macos.xml",
+      "sha256": "04fba5b68317bd6da6f0d42f9f933f44444f9f0c0a0716d945c9931ff4dcaf98",
+      "url": "https://github.com/yoahnl/avelune/releases/download/avelune-converter-v0.1.1/appcast-macos.xml"
+    }
+  ],
+  "buildNumber": 2,
+  "bundleId": "com.yoahnl.avelune.converter",
+  "channel": "stable",
+  "product": "avelune-converter",
+  "releaseNotesUrl": "https://github.com/yoahnl/avelune/releases/tag/avelune-converter-v0.1.1",
+  "revision": "6751612cdc2fc2f422ea9f127d3d16d778ce83a7",
+  "schemaVersion": 1,
+  "tag": "avelune-converter-v0.1.1",
+  "version": "0.1.1"
+}
