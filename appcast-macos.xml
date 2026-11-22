@@ -4,15 +4,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Avelune Studio</title>
         <item>
-            <title>0.3.39</title>
-            <pubDate>Sat, 21 Nov 2026 23:21:40 +0000</pubDate>
-            <sparkle:version>339</sparkle:version>
-            <sparkle:shortVersionString>0.3.39</sparkle:shortVersionString>
+            <title>0.3.40</title>
+            <pubDate>Sun, 22 Nov 2026 18:59:57 +0000</pubDate>
+            <sparkle:version>340</sparkle:version>
+            <sparkle:shortVersionString>0.3.40</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/yoahnl/avelune/releases/download/avelune-studio-v0.3.39/Avelune-Studio-0.3.39-macOS.app.zip" length="433048485" type="application/octet-stream" sparkle:edSignature="F1YFm15FIM2mX8WB/BuhkfapGD3jBYOp6xYtLeOWDaScOSPMa1vWTtJTfegNQ5M8AZqev0ft9i+Lr0w/Lu58DA=="></enclosure>
+            <enclosure url="https://github.com/yoahnl/avelune/releases/download/avelune-studio-v0.3.40/Avelune-Studio-0.3.40-macOS.app.zip" length="433073249" type="application/octet-stream" sparkle:edSignature="ljfUMn5Nth6sF3FiT/GavVjQRHtSJ8nD9Eb15lBPfXDucoz6VDWeyvexr+lEbESKcJD3iO32ehEvLf1cxuoKBw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 56R3uVtDHOq9hVxNtHN1lSW7NHX+oWmUAIfQdPppkUNsRERQWIsDaewk4haPiRLP5q22XzbaHUjcOUP27DWBCw==
+edSignature: LIgH+fA3vrl2a0F5r4y0HUXpWUE6xjO6YQn+lDvFXkN3J3380hJEc2XRJdpLMdrMbO4CprxBRYf5l5sFGXLGCg==
 length: 1083
 -->
