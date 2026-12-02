@@ -4,12 +4,12 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#090b1b">
-    <meta name="description" content="La politique de confidentialité d’Avelune : vos jeux, vos préférences et vos sauvegardes restent sur votre appareil.">
+    <meta name="description" content="Découvrez quelles données Avelune conserve sur votre appareil et ce que vous partagez en activant les sauvegardes cloud ou les diagnostics.">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="fr_FR">
     <meta property="og:site_name" content="Avelune">
     <meta property="og:title" content="Confidentialité · Avelune">
-    <meta property="og:description" content="La politique de confidentialité d’Avelune : vos jeux, vos préférences et vos sauvegardes restent sur votre appareil.">
+    <meta property="og:description" content="Découvrez quelles données Avelune conserve sur votre appareil et ce que vous partagez en activant les sauvegardes cloud ou les diagnostics.">
     <meta property="og:url" content="https://yoahnl.github.io/avelune/privacy/">
     <meta property="og:image" content="https://yoahnl.github.io/avelune/assets/brand/avelune-moon.png">
     <meta property="og:image:width" content="1254">
@@ -41,44 +41,50 @@
         <section class="page-hero section-wrap">
           <p class="eyebrow">Confidentialité</p>
           <h1>Votre aventure<br><em>reste la vôtre.</em></h1>
-          <p>Avelune a été conçue pour fonctionner sans compte, sans publicité et sans collecte de données personnelles.</p>
-          <p class="updated">Dernière mise à jour de la politique : 9 août 2026</p>
+          <p>Vous pouvez jouer sans compte. Voici où se trouvent vos données et ce que vous choisissez de partager selon votre version d’Avelune sur iPhone ou iPad.</p>
+          <p class="updated">Politique mise à jour le 2 décembre 2026</p>
         </section>
         <article class="legal-content section-wrap" aria-label="Politique de confidentialité">
           <aside class="legal-summary">
             <p class="eyebrow">En quelques mots</p>
             <h2>Le jeu.<br><em>En toute simplicité.</em></h2>
-            <p>Votre bibliothèque, vos sauvegardes et vos préférences sont conservées localement.</p>
-            <ul><li>Aucun compte à créer</li><li>Aucune publicité</li><li>Aucun outil de suivi</li></ul>
+            <p>La version 1.0.4 distribuée sur l’App Store fonctionne localement. La version 1.0.6 en préparation ajoute des services facultatifs.</p>
+            <ul><li>Jeu hors ligne sans compte</li><li>Sauvegardes cloud sur demande</li><li>Réglages distincts pour les mesures et les rapports de crash</li></ul>
           </aside>
           <div class="legal-sections">
           <section>
-            <h2>1. Données collectées</h2>
-            <p>Avelune ne collecte, ne transmet et ne vend aucune donnée personnelle. L’application n’intègre aucun outil publicitaire, analytique ou de suivi et ne nécessite pas la création d’un compte.</p>
+            <h2>Que conserve mon appareil&nbsp;?</h2>
+            <p>Avec la version 1.0.4, les jeux, les sauvegardes, les préférences et les fonds personnalisés restent sur votre appareil. Avelune 1.0.4 fonctionne sans compte et sans outil de mesure d’audience. Vous sélectionnez vous-même le fichier du jeu et, si vous le souhaitez, une photo pour le fond. Ces fichiers restent locaux, y compris dans la version 1.0.6.</p>
           </section>
           <section>
-            <h2>2. Données conservées sur l’appareil</h2>
-            <p>Les jeux installés, les sauvegardes, les préférences et les fonds personnalisés sont stockés localement sur votre appareil. Ces éléments ne sont pas envoyés à Avelune ni à un service tiers. Ils restent présents jusqu’à leur suppression depuis l’application ou la suppression d’Avelune.</p>
+            <h2>Comment fonctionnent le compte et les sauvegardes en 1.0.6&nbsp;?</h2>
+            <p>Si vous choisissez «&nbsp;Continuer avec Apple&nbsp;», Apple et Google Firebase Authentication traitent les identifiants nécessaires pour vous connecter à votre compte Avelune. L’app ne demande ni votre nom ni votre adresse e-mail lors de cette connexion. Vous pouvez jouer en invité sans activer ces services.</p>
+            <p>La synchronisation s’active séparément. Google Cloud Firestore conserve alors sous votre identifiant de compte la progression, les données de partie, le jeu, sa version et les informations nécessaires pour retrouver la bonne sauvegarde. Vous choisissez si vos parties locales existantes doivent aussi être copiées. Pour chaque emplacement et version du jeu, le service conserve la sauvegarde active, la précédente et, le cas échéant, les copies nécessaires à la résolution de conflits.</p>
           </section>
           <section>
-            <h2>3. Fichiers et photos sélectionnés</h2>
-            <p>Lorsque vous installez une aventure ou choisissez un fond personnalisé, vous sélectionnez vous-même un fichier ou une photo à l’aide du sélecteur du système. Avelune utilise ce contenu uniquement sur votre appareil pour installer le jeu ou afficher le fond choisi. Aucun fichier ni aucune photo n’est transmis à Avelune ou à un service tiers.</p>
+            <h2>Que partagent les réglages de diagnostic en 1.0.6&nbsp;?</h2>
+            <p>Le partage des mesures de chargement et celui des rapports de crash sont désactivés par défaut. Vous pouvez activer ou désactiver chacun séparément dans les réglages.</p>
+            <p>Si vous partagez les mesures de chargement, Google Analytics pour Firebase reçoit l’étape, sa durée, son résultat, l’identifiant et la version du jeu, le build du lecteur et, selon l’étape, le mode de lancement et l’utilisation du cache. Analytics peut également enregistrer les sessions et interactions, un identifiant d’instance de l’app et une zone géographique approximative déduite de l’adresse IP. Cette mesure n’utilise pas votre position GPS.</p>
+            <p>Si vous partagez les rapports de crash, Google Firebase Crashlytics reçoit des informations sur les plantages et certaines erreurs, notamment les piles d’appels, l’état technique de l’app, les versions du jeu, de l’app et du système, le modèle de l’appareil et des identifiants d’installation ou de session. Ces éléments servent à reproduire et corriger les problèmes.</p>
           </section>
           <section>
-            <h2>4. Services tiers</h2>
-            <p>Avelune n’utilise aucun service tiers de publicité, d’analyse comportementale ou de suivi. Aucun identifiant publicitaire n’est créé ou consulté par l’application.</p>
+            <h2>Que contient un signalement manuel&nbsp;?</h2>
+            <p>Dans «&nbsp;Bugs et diagnostics&nbsp;», vous pouvez rédiger et relire le rapport. Il contient votre texte, le modèle de l’appareil, la version du système et celle d’Avelune. Vous pouvez retirer les mesures de chargement et les codes d’erreur récents avant le partage. La feuille de partage d’iOS vous laisse choisir le destinataire.</p>
+            <p>Lorsque l’envoi à l’assistance depuis l’app est disponible, il demande une connexion. Le service associe alors le rapport et son numéro de suivi à votre compte dans Firestore. Les personnes autorisées à traiter les signalements peuvent le consulter. En l’absence de confirmation d’envoi, vous pouvez utiliser le partage local ou contacter l’assistance.</p>
           </section>
           <section>
-            <h2>5. Enfants</h2>
-            <p>Avelune ne recueille aucune information permettant d’identifier ses utilisateurs, y compris les enfants.</p>
+            <h2>Qui traite ces données&nbsp;?</h2>
+            <p>Yoahn Linard édite Avelune et utilise ces services pour la connexion, la synchronisation, l’assistance et l’amélioration du lecteur. Avelune n’affiche pas de publicité, ne vend pas vos données et n’utilise pas ces informations pour vous suivre à des fins publicitaires entre des apps ou des sites d’autres sociétés. Les services Firebase peuvent traiter des informations techniques de connexion et d’installation pour fournir et sécuriser leurs services.</p>
+            <p>Les règles de conservation dépendent du service. Les identifiants et les durées de conservation des données techniques sont détaillés dans la <a href="https://firebase.google.com/support/privacy">documentation de confidentialité de Firebase</a>.</p>
           </section>
           <section>
-            <h2>6. Évolution de cette politique</h2>
-            <p>Cette politique pourra être mise à jour si le fonctionnement d’Avelune évolue. La date affichée en haut de cette page indiquera la dernière révision.</p>
+            <h2>Comment arrêter le partage ou effacer mes données&nbsp;?</h2>
+            <p>Vous pouvez suspendre la synchronisation et désactiver les partages de diagnostic depuis les réglages. Suspendre la synchronisation laisse les sauvegardes déjà envoyées dans votre compte. La suppression de l’app retire ses données locales de cet appareil.</p>
+            <p>Dans les réglages du compte de la version 1.0.6, «&nbsp;Supprimer mon compte&nbsp;» demande une nouvelle authentification Apple. Une fois la suppression confirmée par le service, le compte, ses sauvegardes cloud et ses signalements manuels sont effacés. L’app efface aussi les copies de ce compte sur cet appareil et conserve les parties invitées. Si la commande est indisponible ou échoue, vous pouvez demander la suppression directement à l’assistance ci-dessous.</p>
           </section>
           <section>
-            <h2>7. Nous contacter</h2>
-            <p>Pour toute question relative à Avelune ou à cette politique, vous pouvez écrire à <a href="mailto:yoahn.l@me.com">yoahn.l@me.com</a>.</p>
+            <h2>Comment exercer mes droits&nbsp;?</h2>
+            <p>Pour demander l’accès à vos données, leur rectification ou leur effacement, ou pour toute question sur leur utilisation, écrivez à Yoahn Linard. Si votre demande concerne un signalement, vous pouvez joindre son numéro de suivi. <a href="mailto:yoahn.l@me.com">Contacter l’assistance</a>.</p>
           </section>
                   </div>
         </article>
