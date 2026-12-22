@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "0.3.42",
-  "tag": "avelune-studio-v0.3.42",
-  "publishedAt": "2026-12-03T20:42:17.000Z",
-  "releaseNotesUrl": "https://github.com/yoahnl/avelune/releases/tag/avelune-studio-v0.3.42"
+  "version": "0.3.43",
+  "tag": "avelune-studio-v0.3.43",
+  "publishedAt": "2026-12-22T16:56:00.000Z",
+  "releaseNotesUrl": "https://github.com/yoahnl/avelune/releases/tag/avelune-studio-v0.3.43"
 }
